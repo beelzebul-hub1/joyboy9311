@@ -156,8 +156,8 @@ threading.Thread(target=export_points_loop, daemon=True).start()
 # ---------------- RUN -----------------
 twitch_miner.mine(
     [
+        Streamer("taptorgamer"),
         Streamer("waffletrades_"),
-        Streamer("copieburger"),
         Streamer("imshayph"),
     ],
     followers=False,
