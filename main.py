@@ -42,8 +42,8 @@ threading.Thread(target=run_flask, daemon=True).start()
 
 # ---------------- MINER ----------------
 twitch_miner = TwitchChannelPointsMiner(
-    username="joyboy9311",
-    password="@Y0NhqJUGtFP1mdeZZs5",
+    username="crypticmangowww",
+    password="Du5bG8#f6fJ$enQz2^5U",
     claim_drops_startup=False,
     priority=[
         Priority.STREAK,
@@ -134,7 +134,7 @@ def export_points_loop():
             # send to website
             try:
                 requests.post(
-                    "https://render-b1yk.onrender.com/api/update",
+                    "https://render-1-ethy.onrender.com/api/update",
                     json=data,
                     timeout=10
                 )
@@ -154,11 +154,10 @@ threading.Thread(target=export_points_loop, daemon=True).start()
 
 
 # ---------------- RUN -----------------
-twitch_miner.mine(
-    [
-        Streamer("taptorgamer"),
+twitch_miner.mine([
+        Streamer("shayph"),
+        Streamer("copieburger"),
         Streamer("waffletrades_"),
-        Streamer("imshayph"),
     ],
     followers=False,
     followers_order=FollowersOrder.ASC
